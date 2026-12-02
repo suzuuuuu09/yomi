@@ -13,7 +13,7 @@ overrides:
   cookie@<0.7.0: ^0.7.0
   deepmerge-ts@<8.0.0: ^8.0.0
   effect@<3.20.0: ^3.20.0
-  esbuild@<=0.24.2: ^0.25.0
+  esbuild@<=0.24.2: ^0.28.0
   esbuild@>=0.27.3 <0.28.1: ^0.28.1
   hono@<4.11.10: ^4.11.10
   hono@<4.11.7: ^4.11.7
@@ -2261,10 +2261,6 @@ packages:
   hls.js@1.7.3:
     resolution: {integrity: sha512-MsPlx6yVW4Qv4C7mEVou4/gk/5cN2dVxOTnrNjPSmyH2f0Ln+/UkG10Ax1PE6OvrmTVPKgQYozTtBaPOuCzq7A==}
 
-  hono@4.13.14:
-    resolution: {integrity: sha512-yhRLQ21U6qa9Hsu2N7Qcbh8tE+WKEcoErjIo56LeSGiGXGp9sA7UpE86Ui9uexb61KakiGwuHMn2QdV7w6i6kQ==}
-    engines: {node: '>=16.9.0'}
-
   hono@4.13.16:
     resolution: {integrity: sha512-AOLOEhvrV+iH92xXCnFr/5+3KjPKcI3xP63XJtX5spAnkznPdHijlIsUTpi7/9EhWqrTCekw5c5zh1K+YsVw7A==}
     engines: {node: '>=16.9.0'}
@@ -3876,7 +3872,7 @@ snapshots:
 
   '@esbuild-kit/core-utils@3.3.2':
     dependencies:
-      esbuild: 0.25.12
+      esbuild: 0.28.2
       source-map-support: 0.5.21
 
   '@esbuild-kit/esm-loader@2.6.5':
@@ -4040,9 +4036,9 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@hono/node-server@2.0.12(hono@4.13.14)':
+  '@hono/node-server@2.0.12(hono@4.13.16)':
     dependencies:
-      hono: 4.13.14
+      hono: 4.13.16
     optional: true
 
   '@hono/swagger-ui@0.6.1(hono@4.13.16)':
@@ -4495,13 +4491,13 @@ snapshots:
       '@electric-sql/pglite': 0.3.15
       '@electric-sql/pglite-socket': 0.0.20(@electric-sql/pglite@0.3.15)
       '@electric-sql/pglite-tools': 0.2.20(@electric-sql/pglite@0.3.15)
-      '@hono/node-server': 2.0.12(hono@4.13.14)
+      '@hono/node-server': 2.0.12(hono@4.13.16)
       '@mrleebo/prisma-ast': 0.13.1
       '@prisma/get-platform': 7.2.0
       '@prisma/query-plan-executor': 7.2.0
       foreground-child: 3.3.1
       get-port-please: 3.2.0
-      hono: 4.13.14
+      hono: 4.13.16
       http-status-codes: 2.3.0
       pathe: 2.0.3
       proper-lockfile: 4.1.2
@@ -5486,9 +5482,6 @@ snapshots:
   hex-rgb@4.3.0: {}
 
   hls.js@1.7.3: {}
-
-  hono@4.13.14:
-    optional: true
 
   hono@4.13.16: {}
 
