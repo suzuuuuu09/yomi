@@ -60,7 +60,7 @@
     "postcss": "^8.5.18",
     "tsx": "^4.21.0",
     "typescript": "^5",
-    "vite": "^8.3.5",
+    "vite": "^8.3.7",
     "vite-css-modules": "^1.16.0",
     "vitest": "^4.1.12"
   },
